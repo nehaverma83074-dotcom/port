@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head >
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lab Assessment 1</title>
+
+<style>
+
+  body{
+    background-color: aliceblue;
+  }
+
+  /* PAGE WRAPPER (white card) */
+  .page{
+    max-width:900px;
+    margin:20px auto;
+    background:#ffffff;
+    border:1px solid #d4d4d4;
+  }
+
+  /* TOP NAVBAR */
+  #div1{
+    background:rgb(78, 78, 233);
+    color:white;
+    padding:12px 24px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+  #div1 h3{
+    font-size:18px;
+  }
+  #div1 > div{
+    display:flex;
+    gap:18px;
+  }
+  #div1 a{
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+  }
+
+  /* MAIN CONTENT PADDING */
+  .content{
+    padding:24px;
+  }
+
+  /* HERO SECTION (Hi I am + image) */
+  #div2{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+  }
+  #div2 h1{
+    font-size:32px;
+    margin-bottom:6px;
+  }
+  #div2 h1:nth-child(2){
+    color:#ff5a4f;            /* Full Stack Developer in orange */
+  }
+  #div2 p{
+    font-size:14px;
+    color:#4b5563;
+  }
+  #myimg{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    background:#e5f0ff;
+  }
+
+  /* SECTION HEADINGS */
+  h2{
+    font-size:20px;
+    margin:10px 0;
+  }
+
+  section{
+    margin-bottom:24px;
+  }
+
+  /* ABOUT TEXT */
+  #About + div p{
+    font-size:14px;
+    line-height:1.5;
+    text-align:justify;
+  }
+
+  /* SKILLS */
+  #Skill p{
+    font-size:14px;
+  }
+  #Skill > div{
+    display:inline-block;
+    background:rgb(78, 78, 233);
+    color:white;
+    padding:10px 18px;
+    margin-right:10px;
+    margin-top:10px;
+    border-radius:4px;
+    text-align:center;
+    min-width:120px;
+  }
+  #Skill h4{
+    margin-bottom:4px;
+  }
+  #Skill div p{
+    font-size:12px;
+  }
+
+  /* PROJECTS */
+  .projects{
+    background:rgb(196, 191, 191);
+    padding:16px;
+    margin-top:12px;
+    border-radius:4px;
+    text-align:center;
+    font-size:14px;
+  }
+
+  /* CONTACT FORM */
+  #Contact h2{
+    margin-bottom:10px;
+  }
+  #form{
+    max-width:400px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+  .span2{
+    margin-bottom:12px;
+    font-size:14px;
+  }
+  .span2 label{
+    display:block;
+    margin-bottom:4px;
+  }
+  input, textarea{
+    width:100%;
+    padding:6px;
+    border:1px solid #ccc;
+    border-radius:2px;
+    font-size:13px;
+  }
+  textarea{
+    height:80px;
+  }
+  #button{
+    padding:8px 16px;
+    background:rgb(78, 78, 233);
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:14px;
+    border-radius:3px;
+  }
+
+  footer{
+    background:rgb(78, 78, 233);
+    color:white;
+    text-align:center;
+    padding:8px;
+    font-size:12px;
+    margin-top:10px;
+    position:relative;
+  }
+  .back-top{
+    position:absolute;
+    right:16px;
+    top:50%;
+    transform:translateY(-50%);
+    background:white;
+    color:rgb(78, 78, 233);
+    padding:3px 8px;
+    border-radius:3px;
+    font-size:11px;
+     }
+</style>
+</head>
+
+<body>
+<div class="page" id="top">
+
+  <div id="div1">
+    <h3>My Portfolio</h3>
+    <div>
+      <a href="#About">About</a>
+      <a href="#Skill">Skills</a>
+      <a href="#Project">Project</a>
+      <a href="#Contact">Contact</a>
+    </div>
+   </div>
+
+   <div class="content">
+    <div id="div2">
+      <div>
+        <h1> Hi, I am </h1>
+        <h1>Full Stack Developer</h1>
+        <p>Building modern web applications with MERN stock</p>
+      </div>
+      <div>
+        <img src="WhatsApp Image 2025-10-09 at 12.05.07 PM.jpeg" alt="My image" id="myimg">
+      </div>
+   </div>
+
+    <!-- ABOUT -->
+    <section id="About"></section>
+    <div>
+      <h2>About Me </h2>
+      <p>Hello! my name is Neha, and i am currently learning web development. this is my first portfolio website where I showcase my passion for creating interactive and responsive web pages. I am a student at KR Mangalam University, pursuing a BSc degree and i am deeply interested in technology and coding. I love exploring new skills everyday, and I always aim to improve my knowledge in the field at web development. with the hardworking and consistent mindset, I am determined to grow as a developer and built creative projects that make a real impact.</p>
+    </div>
+
+    <!-- SKILLS -->
+    <div><section id="Skill">
+      <h2> My Skills</h2>
+      <div>
+        <h4>HTML</h4>
+        <p>Beginner</p>
+      </div>
+      <div>
+        <h4>CSS</h4>
+        <p>Beginner</p>
+      </div>
+      <div>
+        <h4>JavaScript with Node.js</h4>
+        <p>Beginner</p>
+      </div>
+      <div>
+        <h4>Python</h4>
+        <p>Intermediate</p>
+      </div>
+    </section></div>
+
+    <!-- PROJECTS -->
+    <section id="Project">
+      <h2>My Projects</h2>
+      <div class="projects"><b>Project 1:</b><br><p>A simple HTML, CSS webpage.</p></div>
+      <div class="projects"><b>Project 2:</b><br><p>Another awesome mini project.</p></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="Contact">
+      <h2>Contact Me </h2>
+      <div id="form">
+        <form action="">
+          <div class="span2">
+            <label>First name :</label>
+            <input type="text" placeholder="Enter your name">
+          </div>
+
+          <div class="span2">
+            <label>Email :</label>
+            <input type="email" placeholder="Enter your email">
+          </div>
+
+          <div class="span2">
+            <label>Message :</label>
+            <textarea placeholder="Enter your message"></textarea>
+          </div>
+        </form>
+      </div>
+    </section>
+    <footer>
+    <p>© 2025 Neha | All Rights Reserved</p>
+    <div class="back-top">
+      <a href="#top">Back to Top ↑</a>
+    </div>
+    </footer>
+</body>
+</html>
+
